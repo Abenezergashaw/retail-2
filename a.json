@@ -1,0 +1,1710 @@
+{
+  "Event": {
+    "FeedId": 83,
+    "EventId": "7234072",
+    "ParentEventId": null,
+    "TypeValue": 19,
+    "BettingLayoutEnumValue": 0,
+    "TypeName": "SmartPlayKeno",
+    "SubTypeName": "None",
+    "StartDateTimeAsWords": "2025/10/15 13:57:00",
+    "StartTimeAsWords": "13:57",
+    "FinishTimeAsWords": "13:58",
+    "Race": null,
+    "Boxing": null,
+    "PlayerVsPlayer": null,
+    "Archery": null,
+    "FootballMatch": null,
+    "FootballTournamentMatch": null,
+    "RacingRouletteV2": null,
+    "SpinAndWin": null,
+    "FootballLeagueWeek": null,
+    "IceHockeyMatch": null,
+    "FinalHoopsMatch": null,
+    "PrimaryMarkets": [],
+    "PrimaryMarketsStore": [],
+    "Markets": [
+      {
+        "FeedId": "KenoWin",
+        "Name": "KenoWin",
+        "Abbreviation": null,
+        "ClassValue": 119,
+        "ArcherySelections": [],
+        "BoxingSelections": [],
+        "InstantBetSelections": [],
+        "PlayerVsPlayerSelections": [],
+        "FootballMatchSelections": [],
+        "KenoSelections": [
+          {
+            "MarketClassSelectionID": 55,
+            "FeedId": "59",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "59",
+            "DisplayDescription": "59",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 52,
+            "FeedId": "56",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "56",
+            "DisplayDescription": "56",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 14,
+            "FeedId": "21",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "21",
+            "DisplayDescription": "21",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 75,
+            "FeedId": "77",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "77",
+            "DisplayDescription": "77",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 33,
+            "FeedId": "39",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "39",
+            "DisplayDescription": "39",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 73,
+            "FeedId": "75",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "75",
+            "DisplayDescription": "75",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 35,
+            "FeedId": "40",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "40",
+            "DisplayDescription": "40",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 24,
+            "FeedId": "30",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "30",
+            "DisplayDescription": "30",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 19,
+            "FeedId": "26",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "26",
+            "DisplayDescription": "26",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 57,
+            "FeedId": "60",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "60",
+            "DisplayDescription": "60",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 79,
+            "FeedId": "80",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "80",
+            "DisplayDescription": "80",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 65,
+            "FeedId": "68",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "68",
+            "DisplayDescription": "68",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 31,
+            "FeedId": "37",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "37",
+            "DisplayDescription": "37",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 45,
+            "FeedId": "5",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "5",
+            "DisplayDescription": "5",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 62,
+            "FeedId": "65",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "65",
+            "DisplayDescription": "65",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 74,
+            "FeedId": "76",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "76",
+            "DisplayDescription": "76",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 4,
+            "FeedId": "12",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "12",
+            "DisplayDescription": "12",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 67,
+            "FeedId": "7",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "7",
+            "DisplayDescription": "7",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 29,
+            "FeedId": "35",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "35",
+            "DisplayDescription": "35",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 61,
+            "FeedId": "64",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "64",
+            "DisplayDescription": "64",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 1,
+            "FeedId": "1",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "1",
+            "DisplayDescription": "1",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 12,
+            "FeedId": "2",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "2",
+            "DisplayDescription": "2",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 23,
+            "FeedId": "3",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "3",
+            "DisplayDescription": "3",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 34,
+            "FeedId": "4",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "4",
+            "DisplayDescription": "4",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 56,
+            "FeedId": "6",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "6",
+            "DisplayDescription": "6",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 78,
+            "FeedId": "8",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "8",
+            "DisplayDescription": "8",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 80,
+            "FeedId": "9",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "9",
+            "DisplayDescription": "9",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 2,
+            "FeedId": "10",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "10",
+            "DisplayDescription": "10",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 3,
+            "FeedId": "11",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "11",
+            "DisplayDescription": "11",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 5,
+            "FeedId": "13",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "13",
+            "DisplayDescription": "13",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 6,
+            "FeedId": "14",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "14",
+            "DisplayDescription": "14",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 7,
+            "FeedId": "15",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "15",
+            "DisplayDescription": "15",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 8,
+            "FeedId": "16",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "16",
+            "DisplayDescription": "16",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 9,
+            "FeedId": "17",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "17",
+            "DisplayDescription": "17",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 10,
+            "FeedId": "18",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "18",
+            "DisplayDescription": "18",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 11,
+            "FeedId": "19",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "19",
+            "DisplayDescription": "19",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 13,
+            "FeedId": "20",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "20",
+            "DisplayDescription": "20",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 15,
+            "FeedId": "22",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "22",
+            "DisplayDescription": "22",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 16,
+            "FeedId": "23",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "23",
+            "DisplayDescription": "23",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 17,
+            "FeedId": "24",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "24",
+            "DisplayDescription": "24",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 18,
+            "FeedId": "25",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "25",
+            "DisplayDescription": "25",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 20,
+            "FeedId": "27",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "27",
+            "DisplayDescription": "27",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 21,
+            "FeedId": "28",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "28",
+            "DisplayDescription": "28",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 22,
+            "FeedId": "29",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "29",
+            "DisplayDescription": "29",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 25,
+            "FeedId": "31",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "31",
+            "DisplayDescription": "31",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 26,
+            "FeedId": "32",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "32",
+            "DisplayDescription": "32",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 27,
+            "FeedId": "33",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "33",
+            "DisplayDescription": "33",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 28,
+            "FeedId": "34",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "34",
+            "DisplayDescription": "34",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 30,
+            "FeedId": "36",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "36",
+            "DisplayDescription": "36",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 32,
+            "FeedId": "38",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "38",
+            "DisplayDescription": "38",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 36,
+            "FeedId": "41",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "41",
+            "DisplayDescription": "41",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 37,
+            "FeedId": "42",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "42",
+            "DisplayDescription": "42",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 38,
+            "FeedId": "43",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "43",
+            "DisplayDescription": "43",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 39,
+            "FeedId": "44",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "44",
+            "DisplayDescription": "44",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 40,
+            "FeedId": "45",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "45",
+            "DisplayDescription": "45",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 41,
+            "FeedId": "46",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "46",
+            "DisplayDescription": "46",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 42,
+            "FeedId": "47",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "47",
+            "DisplayDescription": "47",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 43,
+            "FeedId": "48",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "48",
+            "DisplayDescription": "48",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 44,
+            "FeedId": "49",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "49",
+            "DisplayDescription": "49",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 46,
+            "FeedId": "50",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "50",
+            "DisplayDescription": "50",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 47,
+            "FeedId": "51",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "51",
+            "DisplayDescription": "51",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 48,
+            "FeedId": "52",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "52",
+            "DisplayDescription": "52",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 49,
+            "FeedId": "53",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "53",
+            "DisplayDescription": "53",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 50,
+            "FeedId": "54",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "54",
+            "DisplayDescription": "54",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 51,
+            "FeedId": "55",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "55",
+            "DisplayDescription": "55",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 53,
+            "FeedId": "57",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "57",
+            "DisplayDescription": "57",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 54,
+            "FeedId": "58",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "58",
+            "DisplayDescription": "58",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 58,
+            "FeedId": "61",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "61",
+            "DisplayDescription": "61",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 59,
+            "FeedId": "62",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "62",
+            "DisplayDescription": "62",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 60,
+            "FeedId": "63",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "63",
+            "DisplayDescription": "63",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 63,
+            "FeedId": "66",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "66",
+            "DisplayDescription": "66",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 64,
+            "FeedId": "67",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "67",
+            "DisplayDescription": "67",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 66,
+            "FeedId": "69",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "69",
+            "DisplayDescription": "69",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 68,
+            "FeedId": "70",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "70",
+            "DisplayDescription": "70",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 69,
+            "FeedId": "71",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "71",
+            "DisplayDescription": "71",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 70,
+            "FeedId": "72",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "72",
+            "DisplayDescription": "72",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 71,
+            "FeedId": "73",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "73",
+            "DisplayDescription": "73",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 72,
+            "FeedId": "74",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "74",
+            "DisplayDescription": "74",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 76,
+            "FeedId": "78",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "78",
+            "DisplayDescription": "78",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 77,
+            "FeedId": "79",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "79",
+            "DisplayDescription": "79",
+            "ExtraDescription": "",
+            "EntryID": null
+          }
+        ],
+        "LuckyLoot624Selections": [],
+        "RaceSelections": [],
+        "RacingRouletteSelections": [],
+        "SpinAndWinSelections": [],
+        "IceHockeyMatchSelections": [],
+        "FinalHoopsMatchSelections": [],
+        "CricketMatchSelections": [],
+        "MarketClassSelections": [
+          {
+            "ID": 1,
+            "Selection": "1",
+            "Position": 1,
+            "Section": 1,
+            "FeedId": "1",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 12,
+            "Selection": "2",
+            "Position": 2,
+            "Section": 1,
+            "FeedId": "2",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 23,
+            "Selection": "3",
+            "Position": 3,
+            "Section": 1,
+            "FeedId": "3",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 34,
+            "Selection": "4",
+            "Position": 4,
+            "Section": 1,
+            "FeedId": "4",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 45,
+            "Selection": "5",
+            "Position": 5,
+            "Section": 1,
+            "FeedId": "5",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 56,
+            "Selection": "6",
+            "Position": 6,
+            "Section": 1,
+            "FeedId": "6",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 67,
+            "Selection": "7",
+            "Position": 7,
+            "Section": 1,
+            "FeedId": "7",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 78,
+            "Selection": "8",
+            "Position": 8,
+            "Section": 1,
+            "FeedId": "8",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 80,
+            "Selection": "9",
+            "Position": 9,
+            "Section": 1,
+            "FeedId": "9",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 2,
+            "Selection": "10",
+            "Position": 10,
+            "Section": 1,
+            "FeedId": "10",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 3,
+            "Selection": "11",
+            "Position": 11,
+            "Section": 1,
+            "FeedId": "11",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 4,
+            "Selection": "12",
+            "Position": 12,
+            "Section": 1,
+            "FeedId": "12",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 5,
+            "Selection": "13",
+            "Position": 13,
+            "Section": 1,
+            "FeedId": "13",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 6,
+            "Selection": "14",
+            "Position": 14,
+            "Section": 1,
+            "FeedId": "14",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 7,
+            "Selection": "15",
+            "Position": 15,
+            "Section": 1,
+            "FeedId": "15",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 8,
+            "Selection": "16",
+            "Position": 16,
+            "Section": 1,
+            "FeedId": "16",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 9,
+            "Selection": "17",
+            "Position": 17,
+            "Section": 1,
+            "FeedId": "17",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 10,
+            "Selection": "18",
+            "Position": 18,
+            "Section": 1,
+            "FeedId": "18",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 11,
+            "Selection": "19",
+            "Position": 19,
+            "Section": 1,
+            "FeedId": "19",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 13,
+            "Selection": "20",
+            "Position": 20,
+            "Section": 1,
+            "FeedId": "20",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 14,
+            "Selection": "21",
+            "Position": 21,
+            "Section": 1,
+            "FeedId": "21",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 15,
+            "Selection": "22",
+            "Position": 22,
+            "Section": 1,
+            "FeedId": "22",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 16,
+            "Selection": "23",
+            "Position": 23,
+            "Section": 1,
+            "FeedId": "23",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 17,
+            "Selection": "24",
+            "Position": 24,
+            "Section": 1,
+            "FeedId": "24",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 18,
+            "Selection": "25",
+            "Position": 25,
+            "Section": 1,
+            "FeedId": "25",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 19,
+            "Selection": "26",
+            "Position": 26,
+            "Section": 1,
+            "FeedId": "26",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 20,
+            "Selection": "27",
+            "Position": 27,
+            "Section": 1,
+            "FeedId": "27",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 21,
+            "Selection": "28",
+            "Position": 28,
+            "Section": 1,
+            "FeedId": "28",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 22,
+            "Selection": "29",
+            "Position": 29,
+            "Section": 1,
+            "FeedId": "29",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 24,
+            "Selection": "30",
+            "Position": 30,
+            "Section": 1,
+            "FeedId": "30",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 25,
+            "Selection": "31",
+            "Position": 31,
+            "Section": 1,
+            "FeedId": "31",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 26,
+            "Selection": "32",
+            "Position": 32,
+            "Section": 1,
+            "FeedId": "32",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 27,
+            "Selection": "33",
+            "Position": 33,
+            "Section": 1,
+            "FeedId": "33",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 28,
+            "Selection": "34",
+            "Position": 34,
+            "Section": 1,
+            "FeedId": "34",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 29,
+            "Selection": "35",
+            "Position": 35,
+            "Section": 1,
+            "FeedId": "35",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 30,
+            "Selection": "36",
+            "Position": 36,
+            "Section": 1,
+            "FeedId": "36",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 31,
+            "Selection": "37",
+            "Position": 37,
+            "Section": 1,
+            "FeedId": "37",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 32,
+            "Selection": "38",
+            "Position": 38,
+            "Section": 1,
+            "FeedId": "38",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 33,
+            "Selection": "39",
+            "Position": 39,
+            "Section": 1,
+            "FeedId": "39",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 35,
+            "Selection": "40",
+            "Position": 40,
+            "Section": 1,
+            "FeedId": "40",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 36,
+            "Selection": "41",
+            "Position": 41,
+            "Section": 2,
+            "FeedId": "41",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 37,
+            "Selection": "42",
+            "Position": 42,
+            "Section": 2,
+            "FeedId": "42",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 38,
+            "Selection": "43",
+            "Position": 43,
+            "Section": 2,
+            "FeedId": "43",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 39,
+            "Selection": "44",
+            "Position": 44,
+            "Section": 2,
+            "FeedId": "44",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 40,
+            "Selection": "45",
+            "Position": 45,
+            "Section": 2,
+            "FeedId": "45",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 41,
+            "Selection": "46",
+            "Position": 46,
+            "Section": 2,
+            "FeedId": "46",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 42,
+            "Selection": "47",
+            "Position": 47,
+            "Section": 2,
+            "FeedId": "47",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 43,
+            "Selection": "48",
+            "Position": 48,
+            "Section": 2,
+            "FeedId": "48",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 44,
+            "Selection": "49",
+            "Position": 49,
+            "Section": 2,
+            "FeedId": "49",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 46,
+            "Selection": "50",
+            "Position": 50,
+            "Section": 2,
+            "FeedId": "50",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 47,
+            "Selection": "51",
+            "Position": 51,
+            "Section": 2,
+            "FeedId": "51",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 48,
+            "Selection": "52",
+            "Position": 52,
+            "Section": 2,
+            "FeedId": "52",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 49,
+            "Selection": "53",
+            "Position": 53,
+            "Section": 2,
+            "FeedId": "53",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 50,
+            "Selection": "54",
+            "Position": 54,
+            "Section": 2,
+            "FeedId": "54",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 51,
+            "Selection": "55",
+            "Position": 55,
+            "Section": 2,
+            "FeedId": "55",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 52,
+            "Selection": "56",
+            "Position": 56,
+            "Section": 2,
+            "FeedId": "56",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 53,
+            "Selection": "57",
+            "Position": 57,
+            "Section": 2,
+            "FeedId": "57",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 54,
+            "Selection": "58",
+            "Position": 58,
+            "Section": 2,
+            "FeedId": "58",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 55,
+            "Selection": "59",
+            "Position": 59,
+            "Section": 2,
+            "FeedId": "59",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 57,
+            "Selection": "60",
+            "Position": 60,
+            "Section": 2,
+            "FeedId": "60",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 58,
+            "Selection": "61",
+            "Position": 61,
+            "Section": 2,
+            "FeedId": "61",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 59,
+            "Selection": "62",
+            "Position": 62,
+            "Section": 2,
+            "FeedId": "62",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 60,
+            "Selection": "63",
+            "Position": 63,
+            "Section": 2,
+            "FeedId": "63",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 61,
+            "Selection": "64",
+            "Position": 64,
+            "Section": 2,
+            "FeedId": "64",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 62,
+            "Selection": "65",
+            "Position": 65,
+            "Section": 2,
+            "FeedId": "65",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 63,
+            "Selection": "66",
+            "Position": 66,
+            "Section": 2,
+            "FeedId": "66",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 64,
+            "Selection": "67",
+            "Position": 67,
+            "Section": 2,
+            "FeedId": "67",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 65,
+            "Selection": "68",
+            "Position": 68,
+            "Section": 2,
+            "FeedId": "68",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 66,
+            "Selection": "69",
+            "Position": 69,
+            "Section": 2,
+            "FeedId": "69",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 68,
+            "Selection": "70",
+            "Position": 70,
+            "Section": 2,
+            "FeedId": "70",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 69,
+            "Selection": "71",
+            "Position": 71,
+            "Section": 2,
+            "FeedId": "71",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 70,
+            "Selection": "72",
+            "Position": 72,
+            "Section": 2,
+            "FeedId": "72",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 71,
+            "Selection": "73",
+            "Position": 73,
+            "Section": 2,
+            "FeedId": "73",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 72,
+            "Selection": "74",
+            "Position": 74,
+            "Section": 2,
+            "FeedId": "74",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 73,
+            "Selection": "75",
+            "Position": 75,
+            "Section": 2,
+            "FeedId": "75",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 74,
+            "Selection": "76",
+            "Position": 76,
+            "Section": 2,
+            "FeedId": "76",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 75,
+            "Selection": "77",
+            "Position": 77,
+            "Section": 2,
+            "FeedId": "77",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 76,
+            "Selection": "78",
+            "Position": 78,
+            "Section": 2,
+            "FeedId": "78",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 77,
+            "Selection": "79",
+            "Position": 79,
+            "Section": 2,
+            "FeedId": "79",
+            "MarketClassID": 119
+          },
+          {
+            "ID": 79,
+            "Selection": "80",
+            "Position": 80,
+            "Section": 2,
+            "FeedId": "80",
+            "MarketClassID": 119
+          }
+        ],
+        "FootballTournamentMatchSelections": [],
+        "LuckyRacingSelections": [],
+        "AnimalitosSelections": [],
+        "Split": null,
+        "IsClassAvailableForBetting": true,
+        "IsClassParticipants": false,
+        "ClassEnumValue": "KenoWin",
+        "MarketClassID": 119,
+        "DisplayDescription": "Win",
+        "AmericanDisplayDescription": null,
+        "CssClass": null,
+        "BettingLayouts": [],
+        "WinningSelectionID": "5,7,12,21,26,30,35,37,39,40,56,59,60,64,65,68,75,76,77,80",
+        "WinningSelectionDescription": null,
+        "ResourceKey": "KenoWin",
+        "ID": "83-19-7234072-119",
+        "HasErrorOccured": false,
+        "ErrorMessage": null
+      },
+      {
+        "FeedId": "HeadsAndTails",
+        "Name": "HeadsAndTails",
+        "Abbreviation": null,
+        "ClassValue": 120,
+        "ArcherySelections": [],
+        "BoxingSelections": [],
+        "InstantBetSelections": [],
+        "PlayerVsPlayerSelections": [],
+        "FootballMatchSelections": [],
+        "KenoSelections": [
+          {
+            "MarketClassSelectionID": 82,
+            "FeedId": "Heads",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "Heads",
+            "DisplayDescription": "Heads",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 81,
+            "FeedId": "Evens",
+            "Odds": 0,
+            "IsWinner": true,
+            "Sort": 0,
+            "FeedDescription": "Evens",
+            "DisplayDescription": "Evens",
+            "ExtraDescription": "",
+            "EntryID": null
+          },
+          {
+            "MarketClassSelectionID": 83,
+            "FeedId": "Tails",
+            "Odds": 0,
+            "IsWinner": false,
+            "Sort": 0,
+            "FeedDescription": "Tails",
+            "DisplayDescription": "Tails",
+            "ExtraDescription": "",
+            "EntryID": null
+          }
+        ],
+        "LuckyLoot624Selections": [],
+        "RaceSelections": [],
+        "RacingRouletteSelections": [],
+        "SpinAndWinSelections": [],
+        "IceHockeyMatchSelections": [],
+        "FinalHoopsMatchSelections": [],
+        "CricketMatchSelections": [],
+        "MarketClassSelections": [
+          {
+            "ID": 82,
+            "Selection": "Heads",
+            "Position": 1,
+            "Section": 0,
+            "FeedId": "Heads",
+            "MarketClassID": 120
+          },
+          {
+            "ID": 81,
+            "Selection": "Evens",
+            "Position": 2,
+            "Section": 0,
+            "FeedId": "Evens",
+            "MarketClassID": 120
+          },
+          {
+            "ID": 83,
+            "Selection": "Tails",
+            "Position": 3,
+            "Section": 0,
+            "FeedId": "Tails",
+            "MarketClassID": 120
+          }
+        ],
+        "FootballTournamentMatchSelections": [],
+        "LuckyRacingSelections": [],
+        "AnimalitosSelections": [],
+        "Split": null,
+        "IsClassAvailableForBetting": true,
+        "IsClassParticipants": false,
+        "ClassEnumValue": "HeadsAndTails",
+        "MarketClassID": 120,
+        "DisplayDescription": "Heads and Tails",
+        "AmericanDisplayDescription": null,
+        "CssClass": null,
+        "BettingLayouts": [],
+        "WinningSelectionID": null,
+        "WinningSelectionDescription": null,
+        "ResourceKey": "HeadsAndTails",
+        "ID": "83-19-7234072-120",
+        "HasErrorOccured": false,
+        "ErrorMessage": null
+      }
+    ],
+    "Events": null,
+    "AdjustedStartTime": "/Date(1760525820512)/",
+    "AdjustedFinishTime": "/Date(1760525886512)/",
+    "BetCloseTime": "/Date(1760525820512)/",
+    "Number": 9118,
+    "StatusValue": 6,
+    "IsFinished": true,
+    "FeedGuid": "00000000-0000-0000-0000-000000000000",
+    "CacheExpiryDate": null,
+    "CacheExpiryDateAsWords": "",
+    "EstimatedFinishTime": "/Date(1760525906512)/",
+    "IsNow": false,
+    "IsNext": false,
+    "HasBeenProcessed": false,
+    "GameProviderGUID": "00000000-0000-0000-0000-000000000000",
+    "IceHockeyLeagueWeek": null,
+    "FinalHoopsLeagueWeek": null,
+    "FootballTournamentLeagueWeek": null,
+    "CricketMatch": null,
+    "LuckyRacing": null,
+    "Animalitos": null,
+    "ID": "83-19-7234072",
+    "HasErrorOccured": false,
+    "ErrorMessage": null
+  }
+}
